@@ -1,0 +1,15 @@
+Power BI DAX measures (create these in the Sales table)
+
+Total Sales = SUM(Sales[Sales])
+Total Profit = SUM(Sales[Profit])
+Total Quantity = SUM(Sales[Quantity])
+Average Discount = AVERAGE(Sales[Discount])
+Profit Margin = DIVIDE([Total Profit], [Total Sales], 0)
+
+Suggested visuals:
+- KPI cards: [Total Sales], [Total Profit], [Total Quantity], [Average Discount]
+- Line chart: Calendar[Date] on X-axis; [Total Sales] on Y-axis
+- Clustered column chart: Categories[Category] on X-axis; [Total Sales] on Y-axis
+- Histogram: create bins from Sales[Sales], then use count of TransactionID
+- Matrix: Categories[Category] as rows; measures such as [Total Sales], [Total Profit], [Total Quantity]
+- Table: Sales[Date], Categories[Category], Sales[Sales], Sales[Quantity], Sales[Discount], Sales[Profit]
