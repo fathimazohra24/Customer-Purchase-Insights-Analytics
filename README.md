@@ -1,8 +1,12 @@
-# 👨🏻‍💻Customer Purchase Insights Analytics Project
+# 👨🏻‍💻 Customer Purchase Insights Analytics Project
 
 ## Project Overview
 
-This project analyzes customer shopping behavior to identify purchasing trends, customer preferences, spending patterns, and factors influencing buying decisions. Using SQL, Python, and Power BI, the project transforms raw retail transaction data into actionable business insights that support data-driven decision-making.
+This project focuses on analyzing retail transaction data to identify sales trends, product category performance, profitability, and purchasing patterns.
+
+Using Python, SQL, and Power BI, the project follows an end-to-end data analytics workflow — from data preparation and exploratory analysis to business insights and interactive dashboard development.
+
+The objective is to transform raw transaction data into meaningful insights that can help businesses understand sales performance, monitor profitability, and make data-driven decisions.
 
 ---
 
@@ -11,203 +15,237 @@ This project analyzes customer shopping behavior to identify purchasing trends, 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
 ![Microsoft Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-----
+---
 
 ## Business Problem
 
-Retail businesses generate large volumes of customer transaction data every day. However, without proper analysis, valuable insights regarding customer behavior, purchasing habits, and sales performance remain hidden.
+Retail businesses generate large volumes of transaction data. Without proper analysis, it can be difficult to identify sales trends, evaluate product performance, monitor profitability, and understand the impact of discounts.
 
 The objective of this project is to:
 
-* Understand customer purchasing patterns
-* Identify high-value customer segments
-* Analyze spending behavior across demographics
-* Discover product and category preferences
-* Generate business recommendations to improve sales and customer engagement
+- Analyze overall sales and profit performance.
+- Identify the highest- and lowest-performing product categories.
+- Understand monthly sales trends.
+- Evaluate product quantities sold.
+- Analyze discount patterns.
+- Generate insights to support business decisions.
 
 ---
 
 ## Dataset
 
-The dataset contains customer shopping behavior information, including:
+The project uses a retail transaction dataset containing **551 transaction records** across six product categories.
 
-* Customer Demographics
-* Purchase Amount
-* Product Categories
-* Payment Methods
-* Shopping Frequency
-* Subscription Status
-* Discounts Applied
-* Previous Purchases
-* Seasonal Trends
+The dataset includes:
+
+- Transaction ID
+- Transaction Date
+- Product Category
+- Sales Amount
+- Quantity Sold
+- Discount
+- Profit
+
+**Product Categories:**
+- Electronics
+- Clothing
+- Home Appliances
+- Books
+- Beauty
+- Sports
+
+*Note: The dataset is synthetic sample data created for project demonstration and analysis purposes.*
 
 ---
 
 ## Tools & Technologies
 
-| Tool       | Purpose                                   |
-| ---------- | ----------------------------------------- |
-| Python     | Data Cleaning & Exploratory Data Analysis |
-| Pandas     | Data Manipulation                         |
-| NumPy      | Numerical Analysis                        |
-| Matplotlib | Data Visualization                        |
-| Seaborn    | Statistical Visualization                 |
-| SQL        | Business Query Analysis                   |
-| Power BI   | Interactive Dashboard Development         |
-| GitHub     | Version Control & Portfolio Hosting       |
+| Tool | Purpose |
+|---|---|
+| Python | Data cleaning, analysis, and visualization |
+| Pandas | Data manipulation and aggregation |
+| Matplotlib | Data visualization and dashboard generation |
+| SQL | Business query analysis |
+| Power BI | Interactive dashboard development |
+| Microsoft Excel | Data inspection and preparation |
+| Git & GitHub | Version control and project hosting |
 
 ---
 
 ## Project Workflow
 
-### 1. Data Preparation (Python)
+### 1. Data Preparation & Analysis (Python)
 
-* Imported raw retail dataset
-* Checked data quality and completeness
-* Handled missing values
-* Validated data types
-* Performed exploratory data analysis
-* Generated summary statistics
+Python was used to load, clean, process, and analyze the retail transaction dataset.
+
+Key activities included:
+
+- Imported the dataset using Pandas.
+- Checked the required columns and data structure.
+- Converted transaction dates into datetime format.
+- Converted sales, quantity, discount, and profit columns into numeric formats.
+- Handled invalid or missing values.
+- Calculated key performance indicators (KPIs).
+- Grouped transactions by product category.
+- Analyzed monthly sales performance.
+- Identified the highest- and lowest-performing categories and months.
+
+**Key metrics calculated:**
+- Total Sales
+- Total Profit
+- Total Quantity Sold
+- Average Discount
+- Profit Margin
+
+The Python script also generates a visual sales analysis dashboard using Matplotlib, presenting key metrics and category-level performance.
+
+### Python Code
+
+The following screenshot shows the Python implementation used for data preparation, analysis, and visualization.
+
+![Python Analysis Code](images/python-analysis-code.png)
 
 ### 2. Business Analysis (SQL)
 
-SQL queries were used to answer critical business questions regarding customer behavior and sales performance.
+SQL can be used to perform business-focused queries on the transaction dataset, including:
+
+- Total sales and profit calculations.
+- Sales performance by product category.
+- Monthly revenue analysis.
+- Category-wise quantity sold.
+- Average discount analysis.
+- Identification of high-performing product categories.
 
 ### 3. Dashboard Development (Power BI)
 
-Created an interactive dashboard to visualize:
+Power BI was used to develop a visual sales analytics dashboard to present key business metrics and trends.
 
-* Customer demographics
-* Sales trends
-* Category performance
-* Shopping frequency
-* Spending behavior
-* Customer segments
+The dashboard focuses on:
+
+- Overall sales and profit performance.
+- Category-wise sales distribution.
+- Monthly sales trends.
+- Quantity sold by category.
+- Profitability analysis.
+- Discount performance.
+
+### Power BI Dashboard
+
+![Power BI Sales Analytics Dashboard](images/power-bi-dashboard.png)
 
 ---
 
 ## Business Questions Answered
 
-### Customer Analysis
+### Sales Performance
+- What is the total revenue generated?
+- What is the total profit?
+- Which months generate the highest sales?
+- How does sales performance change over time?
 
-* Which age groups spend the most?
-* Which gender contributes the highest revenue?
-* What customer segments generate the highest sales?
+### Product Category Analysis
+- Which product categories generate the highest revenue?
+- Which categories contribute the most profit?
+- Which categories have the highest quantity sold?
+- Which categories perform the weakest?
 
-### Shopping Behavior Analysis
-
-* Which product categories are most popular?
-* How frequently do customers make purchases?
-* Which payment methods are preferred?
-
-### Revenue Analysis
-
-* What is the average purchase value?
-* Which customer groups have the highest spending patterns?
-* How do discounts influence purchase behavior?
-
-### Customer Retention Analysis
-
-* Do subscription customers spend more?
-* What factors influence repeat purchases?
-* Which customer segments demonstrate stronger loyalty?
+### Discount & Profitability Analysis
+- What is the average discount offered?
+- How does profitability vary across categories?
+- What is the overall profit margin?
 
 ---
 
 ## Key Insights
 
-### Customer Spending Patterns
+The analysis helps identify:
 
-* High-frequency shoppers contribute a significant portion of total sales.
-* Customers with subscription memberships show stronger purchasing consistency.
-* Certain demographic groups demonstrate higher average order values.
+### Sales Performance
+- Overall revenue and profit generated across transactions.
+- Monthly variations in sales performance.
+- The strongest and weakest sales periods.
 
 ### Product Performance
+- Revenue contribution from individual product categories.
+- Differences in category-wise profitability.
+- Product categories with higher sales quantities.
 
-* A small number of product categories generate the majority of revenue.
-* Seasonal purchasing patterns influence category demand.
+### Discount & Profitability
+- Average discount levels across transactions.
+- Profit contribution across different categories.
+- Overall profitability in relation to sales.
 
-### Customer Loyalty
-
-* Returning customers contribute substantially to overall revenue.
-* Customers receiving targeted offers show higher engagement levels.
-
-### Payment Preferences
-
-* Digital payment methods are widely preferred.
-* Payment behavior varies across customer segments.
+*The specific findings are calculated from the project dataset and can be reviewed in the generated analysis output and dashboard.*
 
 ---
 
 ## Power BI Dashboard Features
 
 ### Executive Summary
-
-* Total Revenue
-* Average Purchase Value
-* Total Customers
-* Repeat Customer Rate
-
-### Customer Insights
-
-* Customer Segmentation
-* Spending Distribution
-* Demographic Analysis
+- Total Sales
+- Total Profit
+- Total Quantity
+- Average Discount
 
 ### Sales Analysis
+- Monthly Sales Trends
+- Category-wise Sales Performance
+- Revenue Distribution
+- Quantity Analysis
 
-* Product Category Performance
-* Revenue Breakdown
-* Seasonal Trends
+### Profitability Analysis
+- Category-wise Profit
+- Profit Margin
+- Discount Analysis
 
-### Interactive Filters
-
-* Age Group
-* Gender
-* Category
-* Subscription Status
-* Payment Method
+### Interactive Analysis
+- Product Category
+- Transaction Date
+- Sales and Profit Metrics
 
 ---
 
 ## Business Recommendations
 
-### Increase Customer Retention
-
-Develop loyalty programs targeting repeat customers and high-value customer segments.
-
-### Improve Marketing Effectiveness
-
-Create personalized campaigns based on customer demographics and purchasing behavior.
-
 ### Optimize Product Strategy
+Focus on high-performing product categories while reviewing weaker categories to identify opportunities for improvement.
 
-Focus inventory planning and promotional efforts on high-performing product categories.
+### Improve Profitability
+Monitor profit margins across categories and evaluate the impact of discounts on overall profitability.
 
-### Enhance Customer Experience
+### Enhance Sales Planning
+Use monthly sales trends to support inventory planning, promotional campaigns, and sales forecasting.
 
-Leverage shopping frequency and spending trends to offer personalized recommendations.
+### Review Discount Strategies
+Evaluate discount patterns to ensure promotional offers support sales growth without unnecessarily reducing profit.
 
 ---
 
 ## Skills Demonstrated
 
-* Data Cleaning
-* Exploratory Data Analysis (EDA)
-* SQL Query Writing
-* Business Intelligence Reporting
-* Dashboard Design
-* KPI Analysis
-* Customer Segmentation
-* Data Storytelling
-* Business Recommendations
+- Data Cleaning & Preparation
+- Exploratory Data Analysis (EDA)
+- Python Programming
+- Pandas Data Manipulation
+- Data Aggregation
+- Data Visualization
+- SQL Query Analysis
+- Power BI Dashboard Development
+- KPI Analysis
+- Sales & Profitability Analysis
+- Business Insights & Recommendations
+- Git & GitHub
 
 ---
 
 ## Project Outcome
 
-Successfully transformed raw customer shopping data into actionable business insights using Python, SQL, and Power BI, demonstrating an end-to-end analytics workflow commonly used in modern retail and business intelligence environments.
+Developed an end-to-end retail sales analytics project using Python, SQL, and Power BI. The project demonstrates the ability to prepare and analyze transaction data, calculate business performance metrics, identify sales trends, and present findings through visual dashboards.
+
+The project showcases practical data analysis and business intelligence skills through a complete workflow, from raw data processing to actionable business insights.
