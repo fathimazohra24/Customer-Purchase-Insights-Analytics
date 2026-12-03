@@ -1,0 +1,19 @@
+DAX MEASURES
+Create these measures in the Sales table.
+
+Total Sales = SUM(Sales[Sales])
+Total Profit = SUM(Sales[Profit])
+Total Quantity = SUM(Sales[Quantity])
+Average Discount = AVERAGE(Sales[Discount])
+Profit Margin = DIVIDE([Total Profit], [Total Sales], 0)
+Transaction Count = DISTINCTCOUNT(Sales[TransactionID])
+
+Suggested visuals:
+- KPI cards: [Total Sales], [Total Profit], [Total Quantity], [Average Discount]
+- Line chart: Calendar[MonthYear] on X-axis; [Total Sales] on Y-axis
+- Clustered bar chart: Sales[Category] on Y-axis; [Total Sales] on X-axis
+- Column chart: Sales[Category] and [Total Profit]
+- Table: Sales[Date], Sales[Category], Sales[Sales], Sales[Quantity], Sales[Discount], Sales[Profit]
+
+Format Average Discount and Profit Margin as percentages.
+Format Sales and Profit as currency or decimal values consistently.

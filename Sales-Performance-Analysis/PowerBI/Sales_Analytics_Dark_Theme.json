@@ -1,0 +1,14 @@
+{
+  "name": "Sales Analytics - Dark",
+  "dataColors": [
+    "#1F77B4",
+    "#2CA02C",
+    "#4C78A8",
+    "#F2C744",
+    "#8BC34A",
+    "#E45756"
+  ],
+  "background": "#151922",
+  "foreground": "#F2F4F8",
+  "tableAccent": "#1F77B4"
+}
