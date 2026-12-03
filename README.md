@@ -109,7 +109,7 @@ The Python script also generates a visual sales analysis dashboard using Matplot
 
 The following screenshot shows the Python implementation used for data preparation, analysis, and visualization.
 
-![Python Analysis Code](images/python-analysis-code.png)
+![Python Analysis Code](Python Code ss.png)
 
 ### 2. Business Analysis (SQL)
 
@@ -137,7 +137,7 @@ The dashboard focuses on:
 
 ### Power BI Dashboard
 
-![Power BI Sales Analytics Dashboard](images/power-bi-dashboard.png)
+![Power BI Sales Analytics Dashboard](Sales Analytics Dashboard.png)
 
 ---
 
