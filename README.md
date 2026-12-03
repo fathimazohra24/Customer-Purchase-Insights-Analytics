@@ -59,9 +59,6 @@ The dataset includes:
 - Books
 - Beauty
 - Sports
-
-*Note: The dataset is synthetic sample data created for project demonstration and analysis purposes.*
-
 ---
 
 ## Tools & Technologies
@@ -109,8 +106,7 @@ The Python script also generates a visual sales analysis dashboard using Matplot
 
 The following screenshot shows the Python implementation used for data preparation, analysis, and visualization.
 
-![Python Analysis Code](Python Code ss.png)
-
+<img src="Python%20Code%20ss.png" alt="Python Analysis Code" width="600"/>
 ### 2. Business Analysis (SQL)
 
 SQL can be used to perform business-focused queries on the transaction dataset, including:
@@ -137,8 +133,7 @@ The dashboard focuses on:
 
 ### Power BI Dashboard
 
-![Power BI Sales Analytics Dashboard](Sales%20Analytics%20Dashboard.png)
----
+<img src="Sales%20Analytics%20Dashboard.png" alt="Power BI Sales Analytics Dashboard" width="600"/>---
 
 ## Business Questions Answered
 
