@@ -137,8 +137,7 @@ The dashboard focuses on:
 
 ### Power BI Dashboard
 
-![Power BI Sales Analytics Dashboard](Sales Analytics Dashboard.png)
-
+![Power BI Sales Analytics Dashboard](Sales%20Analytics%20Dashboard.png)
 ---
 
 ## Business Questions Answered
